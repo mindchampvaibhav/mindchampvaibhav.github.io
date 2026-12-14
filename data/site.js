@@ -22,7 +22,7 @@ window.SITE = {
   // DRAFT: rewrite these two paragraphs in your own words before you submit.
   about: [
     "Mathematics and logic are my strongest subjects, and programming is where I put them to work. My Grade 12 capstone, a quiz that adjusts its difficulty to each answer, is the project I am proudest of so far, and it runs live on this site.",
-    "Outside class I teach basic digital literacy to tribal children, represent countries at Model United Nations, and have played the piano for ten years. I want to study computer science at a university where I can work on software architecture, intelligent systems and the theory underneath them.",
+    "Outside class I teach basic digital literacy to tribal children, represent countries at Model United Nations, and have played the piano for eight years. I want to study computer science at a university where I can work on software architecture, intelligent systems and the theory underneath them.",
   ],
 
   education: {
@@ -70,7 +70,7 @@ window.SITE = {
         {
           title: "Piano, ABRSM",
           role: "Grades 1–4 with Merit",
-          when: "10 years",
+          when: "8 years",
           text: "Classical and modern piano. Awarded music scholarships for two consecutive years.",
         },
       ],
