@@ -16,7 +16,7 @@ window.SITE = {
   headline: "I build software that adapts to the person using it.",
   intro:
     "Grade 12 student at St. Columba's School, New Delhi. " +
-    "I like problems where mathematics, logic and a working program meet, and I want to study " +
+    "I like problems where AI meets mathematics, logic and programming, and I want to study " +
     "software architecture, intelligent systems and computational theory at university.",
 
   // DRAFT: rewrite these two paragraphs in your own words before you submit.
