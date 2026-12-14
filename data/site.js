@@ -15,7 +15,7 @@ window.SITE = {
   eyebrow: "Applicant, B.S. Computer Science, Fall 2027",
   headline: "I build software that adapts to the person using it.",
   intro:
-    "Grade 12 student at St. Columba's School, New Delhi, ranked in the top 3% of my class. " +
+    "Grade 12 student at St. Columba's School, New Delhi. " +
     "I like problems where mathematics, logic and a working program meet, and I want to study " +
     "software architecture, intelligent systems and computational theory at university.",
 
@@ -30,7 +30,7 @@ window.SITE = {
     place: "1 Ashok Road, New Delhi",
     programme: "Senior High School, Grade 12 (PCM with Computer Science)",
     graduation: "Expected May 2027",
-    standing: "Ranked in the top 3% of the graduating class",
+    standing: "",
     coursework: ["Computer Science (Python, SQL, Data Structures)", "Advanced Mathematics", "Physics", "Chemistry"],
   },
 
